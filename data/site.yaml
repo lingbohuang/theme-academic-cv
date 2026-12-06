@@ -1,0 +1,977 @@
+site:
+  title: Lingbo Huang
+  url: https://lingbohuang.com
+  description: Lingbo Huang — Professor of Economics at the Center for Economic Research, Shandong University.
+    Research in behavioral and experimental economics, cooperation and conflict, distributive justice,
+    charitable giving, and market design.
+  googleAnalytics: G-TJ6Y8X7LJP
+  lastUpdated: '2026'
+profile:
+  name: Lingbo Huang
+  portrait: /images/avatar.jpg
+  email: lingbo.huang@outlook.com
+  cvUrl: /uploads/cv.pdf
+  scholarUrl: https://scholar.google.com/citations?user=BvtCSV4AAAAJ&hl=en
+  ledgerRows:
+  - primary: true
+    label: Employment
+    value: 'Professor, <a href="http://www.cer.sdu.edu.cn/index.htm" target="_blank" rel="noopener">Center
+      for Economic Research</a>, Shandong University'
+  - primary: false
+    label: Editorial
+    value: Associate Editor, <em>Journal of Economic Behavior &amp; Organization</em> (2026–Present)
+  - primary: false
+    label: Fields
+    value: Behavioral &amp; Experimental Economics · Cooperation &amp; Conflict · Distributive Justice
+      · Charitable Giving · Market Design
+topics:
+- id: conflict
+  label: Conflict & Contests
+- id: cooperation
+  label: Cooperation & Norms
+- id: fairness
+  label: Fairness & Giving
+- id: market-design
+  label: Market Design
+- id: policy-methods
+  label: Policy, Beliefs & Methods
+workingPapers:
+- id: school-choice-lottery
+  title: Making School Choice Lotteries Transparent
+  coauthors: with Jun Zhang
+  venue: R&R, **Experimental Economics**, 2025
+  year: 2025
+  topics:
+  - market-design
+  selected: false
+  links:
+  - label: PDF
+    url: /uploads/2025-school-choice-lottery.pdf
+  - label: arXiv
+    url: https://arxiv.org/abs/2501.04243
+  abstract: Lotteries are commonly employed in school choice to fairly resolve priority ties; however,
+    current practices typically keep students uninformed about their lottery outcomes at the time of preference
+    submission. This paper advocates for revealing lottery information to students beforehand. When preference
+    lists are constrained in length, which is a common feature in real-world systems, such disclosure
+    reduces uncertainty and enables students to make more informed decisions. We demonstrate the benefits
+    of lottery revelation through two stylized models. Theoretical predictions are supported by laboratory
+    experiments.
+- id: school-choice-bundle
+  title: Bundled School Choice
+  coauthors: with Jun Zhang
+  venue: '2025'
+  year: 2025
+  topics:
+  - market-design
+  selected: false
+  links:
+  - label: PDF
+    url: /uploads/2025-school-choice-bundle.pdf
+  - label: arXiv
+    url: https://arxiv.org/abs/2501.04241
+  abstract: This paper proposes a novel school choice system where schools are grouped into hierarchical
+    bundles and offered to students as options for preference reports. By listing a bundle, a student
+    seeks admission to any school within it without ranking the schools. This approach helps students
+    who struggle to rank schools precisely and expands options on limited preference lists, potentially
+    improving match outcomes. We design a modified deferred acceptance mechanism to handle bundle reports
+    while preserving stability. Two laboratory experiments support our theory, showing that well-constructed
+    bundles aligned with student preferences enhance welfare and match rates without compromising fairness.
+    Practical applications are discussed.
+- id: geopolitical-risk
+  title: How Do Geopolitical Risk Perceptions Affect Macroeconomic and Personal Expectations?
+  coauthors: with Lu Dong
+  venue: '2025'
+  year: 2025
+  topics:
+  - policy-methods
+  selected: false
+  links:
+  - label: SSRN
+    url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5714902
+  - label: DOI
+    url: https://doi.org/10.2139/ssrn.5714902
+  abstract: We conduct a survey experiment with a representative U.S. sample to investigate the formation
+    of subjective beliefs about geopolitical risks and their causal impact on macroeconomic and personal
+    expectations. To generate nondeceptive, exogenous variation in geopolitical expectations, respondents
+    receive different expert forecasts about the likelihood of U.S.-China military conflict. While respondents
+    update their geopolitical expectations in response to these forecasts, extrapolations to macroeconomic
+    expectations and personal economic outlooks are limited. However, robust correlations between prior
+    beliefs of geopolitical risks and various macroeconomic and personal variables underscore the necessity
+    of routinely measuring geopolitical risk perceptions in surveys regarding economic expectations.
+- id: bargaining-contest
+  title: 'Bluffing and Feigning Weakness in Bargaining Under the Shadow of Conflict: An Experiment'
+  coauthors: with Lu Dong and Jun Zhang
+  venue: '2025'
+  year: 2025
+  topics:
+  - conflict
+  selected: false
+  abstract: We experimentally study bluffing and feigning weakness in a two-player bargaining game under
+    the shadow of conflict. When one bargainer's fighting strength is private information, the theory
+    identifies perfect Bayesian equilibria in which weak bargainers bluff through high demands or strong
+    bargainers feign weakness through moderate demands. Subjects generally use both forms of strategic
+    misrepresentation less often than predicted, and conflict rates across treatments reverse the equilibrium
+    ordering. A one-way message about fighting strength from the informed bargainer does not significantly
+    change bluffing or feigning through demands. However, type-misrepresenting messages are common, and
+    their association with bargaining demands may reflect differential motives to either avoid or escalate
+    conflict, albeit with no significant payoff consequences. A behavioral model combining the informed
+    bargainer's reluctance to choose type-inconsistent demands with the link between the uninformed bargainer's
+    demand and her conflict effort partially reproduces the quantitative patterns of bluffing and feigning
+    weakness.
+- id: parenting-labor-supply
+  title: Believed Gender Differences in Parenting Attitudes and Labor Supply
+  coauthors: with Lu Dong
+  venue: '2025'
+  topics:
+  - fairness
+  year: 2025
+  links:
+  - label: SSRN
+    url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5585750
+  abstract: >-
+    We study gendered beliefs that may sustain "second-hurdle" child penalties at school age. In a
+    large-scale online survey of U.S. parents, respondents evaluated vignettes presenting
+    symmetrically positioned dual-earner parents and reported beliefs about three parenting traits:
+    effectiveness, enjoyment, and willingness. 76% recommend that mothers reduce work and advise
+    larger hour cuts for mothers. Only perceived gendered willingness to sacrifice personal time
+    predicts these gendered recommendations; perceived effectiveness or enjoyment do not. Endorsing
+    traditional family roles strengthens the gap. A randomized video treatment highlighting a
+    career-focused mother leaves recommendations unchanged but increases blame attributed to mothers
+    for the child's poor performance.
+- id: gradual-commitment
+  title: Gradual Commitment in the Power Shift Dilemma
+  coauthors: with Shuguang Jiang and Siyu Shen
+  venue: '2026'
+  topics:
+  - conflict
+  year: 2026
+  links:
+  - label: SSRN
+    url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7343098
+  abstract: >-
+    We experimentally test whether commitment structure—gradual versus one-shot, binding versus
+    non-binding—can resolve conflict in a dynamic power-shift dilemma. Binding Gradual Commitment
+    (BGC), in which parties lock in cooperation one period at a time with irrevocable commitments to
+    future restraint, outperforms other commitment mechanisms. It reduces aggregate conflict and is
+    the only mechanism producing equitable payoffs. Gradualism raises commitment adoption by
+    retaining future strategic flexibility; binding commitment builds credibility over time while
+    non-binding promises lose effectiveness as participants discount them; and binding enforcement
+    blocks opportunistic defection when power shifts. Early cooperation also generates path
+    dependence: parties that establish initial trust maintain low conflict rates throughout. Our
+    findings highlight the importance of commitment structure in conflict resolution when bargaining
+    power shifts over time.
+- id: tech-gender-fairness
+  title: 'Technology, Gender and Fairness: Technology Discount in Redistributive Preferences'
+  coauthors: with Lu Dong and Zahra Murad
+  venue: '2026'
+  topics:
+  - fairness
+  year: 2026
+  links:
+  - label: SSRN
+    url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7719360
+  abstract: >-
+    Assistive technology can raise productivity, but how does unequal access shape judgments of
+    deservingness? In an online experiment with mixed-gender worker pairs, neither worker has access
+    to technological assistance or one is randomly granted access. Spectators allocate bonuses after
+    observing workers' relative performance and access. They compensate losers denied assistance and
+    give less to assisted losers, with effort attributions following the same pattern. Unequal
+    access also narrows the gender gap in redistribution. GPT-moderated interviews reveal concerns
+    about unequal opportunities and reduced credit for assisted output. Spectators remember gender
+    but rarely invoke it, instead emphasising technology access when explaining their allocations.
+- id: integration-sanctions-war
+  title: Economic Integration, Sanctions and Preventive War
+  coauthors: with Lu Dong
+  venue: '2026'
+  topics:
+  - conflict
+  year: 2026
+  abstract: >-
+    Can economic coercion substitute for military force when power is shifting? We study a two-stage
+    bargaining experiment in which economic integration enlarges the gains from peace but shifts
+    future military power toward a rising state. The declining power can accept the rising power's
+    terms, launch preventive war, or impose sanctions that sacrifice surplus for future strength.
+    Integration depth has little effect on conflict. Sanction availability sharply reduces
+    preventive war, even when sanctions are strictly dominated. Contrary to theory, sanctions are
+    imposed rather than merely threatened. They reduce overall conflict and raise efficiency at
+    intermediate integration but mainly postpone fighting at deep integration. Given the choice,
+    declining powers overwhelmingly select the deepest integration level, where sanctions substitute
+    for preventive war. These findings suggest that interdependence shapes conflict through the
+    instruments it provides for managing power shifts, but that using economic coercion to preserve
+    future bargaining strength does not necessarily secure peace.
+- id: dynamic-disclosure
+  title: An Experimental Study of Dynamic Disclosure Games
+  coauthors: Solo-authored
+  venue: '2026'
+  topics:
+  - cooperation
+  year: 2026
+- id: selection-neglect
+  title: Selection Neglect and Inaccurate Statistical Discrimination
+  coauthors: Solo-authored
+  venue: '2026'
+  topics:
+  - fairness
+  year: 2026
+- id: social-cheating
+  title: 'Social Cheating in the Classroom: A Field Experiment'
+  coauthors: with Lu Dong, Peter DeScioli, and Ninghua Du
+  venue: '2018'
+  year: 2018
+  topics:
+  - cooperation
+  links:
+  - label: PDF
+    url: /uploads/2018-cheating.pdf
+  abstract: We study children's cheating by conducting a field experiment in a local primary school. Children
+    graded either their own or another student's test, and they could cheat by misreporting the overall
+    score. Unbeknownst to them, the test-taker's original answers were recorded by carbonless copy paper.
+    As expected, we find that children were generally more likely to cheat for themselves compared to
+    cheating for others. To investigate cheating for others, we vary whether children graded their friend
+    or an acquaintance and whether the grading pairs could discuss the test while grading. For the friend,
+    children cheated little with or without discussion. For the acquaintance, they also rarely cheated
+    without discussion; but with discussion, they cheated frequently, nearly as much as when grading themselves.
+    We discuss implications of these findings on social cheating for theories about reciprocity and reputation.
+publications:
+- id: ai-interview
+  title: 'AI Qualitative Interviews and Automated Thematic Coding: A Case Study for Three Policy-Related
+    Topics'
+  coauthors: with Lu Dong and Linlin Lu
+  venue: '**China Journal of Econometrics**, 2026'
+  year: 2026
+  badges:
+  - In Chinese
+  topics:
+  - policy-methods
+  selected: false
+  links:
+  - label: PDF
+    url: /uploads/2026-ai-interview.pdf
+  - label: Data & Code
+    url: https://doi.org/10.57760/sciencedb.31146
+  - label: DOI
+    url: https://doi.org/10.12012/CJoE2025-0645
+  abstract: With the rapid advancement of large language models (LLMs), the large-scale application of
+    qualitative interviews in economics has become feasible. This paper introduces a multi-agent LLM-based
+    approach to semi-structured qualitative interviewing and develops a complete workflow built upon it.
+    In this framework, AI agents serve as interviewers to conduct standardized yet probing semi-structured
+    interviews. Subsequently, LLMs, assisted by human reviewers, extract thematic insights and perform
+    automated coding from the interview transcripts, thus achieving an integrated process from interviewing
+    to coding. We implemented online interviews on three policy-relevant topics—fertility intentions,
+    personal pension contributions, and stock market participation—and compared the performance of text-based
+    and voice-based input modes. A total of 525 interviews were collected, with an average duration of
+    23 minutes each. The results indicate that, compared with one-off open-ended questioning, AI-led interviews
+    can systematically elicit and track the considerations (themes) activated during multi-turn conversations—including
+    their frequency, turn-level emergence, and co-occurrence patterns—reveal group heterogeneity, and
+    produce results highly correlated with conventional closed-form survey measures. Subjectively, over
+    95% of participants reported positive overall evaluations of the AI interviews, and the majority of
+    participants expressed a preference for AI-conducted interviews. The entire interview and coding pipeline
+    is replicable, auditable, and highly scalable. Finally, we discuss the practical challenges of applying
+    this method in real-world settings and potential strategies to address them.
+  bibtex: |-
+    @article{dong_huang_lu_2026,
+      title = {AI Qualitative Interviews and Automated Thematic Coding: A Case Study for Three Policy-Related Topics},
+      author = {Dong, Lu and Huang, Lingbo and Lu, Linlin},
+      journal = {China Journal of Econometrics},
+      year = {2026},
+      volume = {6},
+      number = {4},
+      pages = {948--975},
+      doi = {10.12012/CJoE2025-0645},
+    }
+- id: match-avoid
+  title: 'It Is Not Just About the Price: Matching Subsidies Fail When the Ask Can Be Avoided'
+  coauthors: with Lata Gangadharan, Philip J. Grossman, and Erte Xiao
+  venue: '**Economic Journal**, 2026'
+  year: 2026
+  topics:
+  - fairness
+  selected: true
+  badges:
+  - In Press
+  links:
+  - label: PDF
+    url: /uploads/2026-match-avoid.pdf
+  - label: Appendix
+    url: /uploads/2026-match-avoid-app.pdf
+  - label: Data & Code
+    url: /uploads/2026-match-avoid-software-data.zip
+  - label: DOI
+    url: https://doi.org/10.1093/ej/ueag044
+  abstract: Economists usually endorse the efficacy of price mechanisms, such as matching subsidies, to
+    foster philanthropic contributions. Our experiments, however, show that the match only increases donations
+    when avoiding the ask is not possible. The data are consistent with a behavioral hypothesis of a ''norm-signaling
+    mechanism'', positing that a match increases the psychological cost of deviating from the norm of
+    giving but only when the ask cannot be avoided. We show that indeed, giving zero, but not avoiding
+    the ask, is perceived as less socially desirable under a match. Our findings highlight the limits
+    and potential welfare losses of matching subsidies.
+  bibtex: |-
+    @article{gangadharan_2026,
+      title = {It Is Not Just About the Price: Matching Subsidies Fail When the Ask Can Be Avoided},
+      author = {Gangadharan, Lata and Grossman, Philip J. and Huang, Lingbo and Xiao, Erte},
+      journal = {Economic Journal},
+      Year = {2026},
+      volume = {},
+      number = {},
+      pages = {},
+      doi = {10.1093/ej/ueag044},
+    }
+- id: optimal-contest
+  title: 'Optimal Contests with Negative Prizes: Theory and Experiment'
+  coauthors: with Jingjing Zhang and Jun Zhang
+  venue: '**Management Science**, 2026'
+  year: 2026
+  topics:
+  - conflict
+  selected: true
+  links:
+  - label: PDF
+    url: /uploads/2026-optimal-contest.pdf
+  - label: Appendix
+    url: /uploads/2026-optimal-contest-app.pdf
+  - label: Data & Code
+    url: /uploads/2026-optimal-contest-software-data.zip
+  - label: DOI
+    url: https://doi.org/10.1287/mnsc.2023.03580
+  abstract: This paper examines the optimal design of contests in the presence of negative prizes and
+    establishes the optimality of a modified all-pay auction with entry fee and reserve. The entry fee
+    always equals the contestants' liability, and the reserve is weakly higher than in contests without
+    negative prizes. The modification involves awarding all contestants a strictly positive prize if none
+    meet the reserve. This optimal contest better incentivizes high-ability contestants by offering them
+    a higher prize augmented by entry fees, while still ensuring full participation from low-ability contestants.
+    Theoretical analysis demonstrates that when contestants' liability is sufficiently high, the same
+    contest maximizes both the expected total effort and winner's effort, with both measures increasing
+    with liability. Numerical simulations show that even with low liability, predictions from the two
+    optimal contests are closely aligned. To test these predictions, we conduct an experiment comparing
+    optimal contests across different liability levels, confirming the ''killing-two-birds-with-one-stone''
+    prediction.
+  bibtex: "@article{huang_2025,\n\ttitle = {Optimal Contests with Negative Prizes: Theory and Experiment},\n\
+    \  author = {Huang, Lingbo and Zhang, Jingjing and Zhang, Jun},\n  journal = {Management Science},\n\
+    \  year = {2026},\n  month = oct,\n  volume = {72},\n  number = {10},\n  pages = {8650--8666},\n\t\
+    doi = {10.1287/mnsc.2023.03580},\n}"
+- id: cooperation-culture
+  title: The Private Solution Trap in Collective Action Problems Across 34 Nations
+  coauthors: with Eugene Malthouse and 70 other coauthors
+  venue: '**Proceedings of the National Academy of Sciences**, 2026'
+  year: 2026
+  topics:
+  - cooperation
+  selected: true
+  links:
+  - label: PDF
+    url: /uploads/2026-cooperation-culture.pdf
+  - label: Appendix
+    url: /uploads/2026-cooperation-culture-app.pdf
+  - label: Data & Code
+    url: https://osf.io/zg8nj/
+  - label: DOI
+    url: https://doi.org/10.1073/pnas.2504632123
+  abstract: 'Collective action problems emerge when individual incentives and group interests are misaligned,
+    as in the case of climate change. Individuals involved in these problems are generally considered
+    to have two options: contribute toward public solutions such as global warming mitigation or free
+    ride. However, many collective action problems today involve a third option of investing in a ''private
+    solution'' such as local adaptation. The availability of this third option can lead to a private solution
+    trap whereby private solutions are adopted, collectively optimal public solutions are not provided,
+    and existing inequalities are exacerbated. We investigated the private solution trap with a collective
+    action game featuring private and public solutions, wealth inequality determined by luck or merit,
+    and participants from 34 countries. We found that the joint existence of private solutions and wealth
+    inequality had a consistent effect across countries: Participants given a higher endowment adopted
+    private solutions almost twice as often as those given a lower endowment, regardless of whether it
+    was determined by luck or merit, and contributed proportionally less toward public solutions. Wealth
+    inequality increased in every country and those given lower endowments were often left unprotected
+    as public solutions were not provided. Across countries, cultural values of hierarchy and harmony
+    were associated with preferences for private and public solutions, respectively. We also identified
+    two universal pathways toward public solution provision: early contributions and conditional cooperation.
+    Our findings highlight the ubiquity of the private solution trap, its cultural underpinnings, and
+    its potential consequences for global collective action problems.'
+  bibtex: "@article{malthouse_2026,\n\ttitle = {The private solution trap in collective action problems\
+    \ across 34 nations},\n\tauthor = {Malthouse, Eugene and Pilgrim, Charlie and Sgroi, Daniel and Accerenzi,\
+    \ Michela and Alfonso, Antonio and Ashraf, Rana Umair and Baard, Max and Banerjee, Sanchayan and Belianin,\
+    \ Alexis and Bhattacharjee, Swagata and Bhattacharya, Mihir and Bra{\\~n}as-Garza, Pablo and C{\\\
+    'a}rdenas, Juan-Camilo and Carriquiry, Miguel and Choi, Syngjoo and Clochard, Gwen-Jiro and Denz{\\\
+    'o}n, Eduardo Ezekiel and Dessoulavy-Sliwinski, Bartlomiej and Dini, Giorgio and Dong, Lu and Ertl,\
+    \ Antal and Exadaktylos, Filippos and Filiz-Ozbay, Emel and Flecke, Sarah Lynn and Galeotti, Fabio\
+    \ and Garcia-Mu{\\~n}oz, Teresa and Hanaki, Nobuyuki and Hollard, Guillaume and Horn, Daniel and Huang,\
+    \ Lingbo and {\\dot{I}}ri{\\c{s}}, Doruk and Kiss, Hubert Janos and Koch, Juliane and Kov{\\'a}{\\\
+    v{r}}{\\'{\\i}}k, Jarom{\\'i}r and Kwarteng, Osbert Kwabena Boadi and Lange, Andreas and Leites, Martin\
+    \ and Leung, Thomas Ho-Fung and Lim, Wooyoung and Morren, Meike and Nockur, Laila and Okyere, Charles\
+    \ Yaw and Oudah, Mayada and Ozkes, Ali I. and Page, Lionel and Park, Junghyun and Pfattheicher, Stefan\
+    \ and Proestakis, Antonios and Ramos, Carlos and Ramos-Sosa, Mapi and Ashraf, Muhammad Saeed and Sanjaya,\
+    \ Muhammad Ryan and Schwaiger, Rene and Sene, Omar and Song, Fei and Spycher, Sarah and Stan{\\v{e}}k,\
+    \ Rostislav and Tanchingco, Norman and Tavoni, Alessandro and te Velde, Vera and V{\\'a}zquez-De Francisco,\
+    \ Mar{\\'i}a Jos{\\'e} and Visser, Martine and Wang, Joseph Tao-Yi and Wang, Willy and Weng, Wei-Chien\
+    \ and Werner, Katharina and Wijayanti, Amanda and Winkler, Ralph and Wooders, John and Ying, Li and\
+    \ Zhen, Wei and Hills, Thomas},\n\tjournal = {Proceedings of the National Academy of Sciences},\n\t\
+    year = {2026},\n\tvolume = {123},\n\tnumber = {12},\n\tpages = {e2504632123},\n\tdoi = {10.1073/pnas.2504632123},\n\
+    }"
+- id: preventive-war-endo
+  title: 'Curtailed Ambition: Endogenous Power Shift and Preventive War'
+  coauthors: with Lu Dong
+  venue: '**Journal of Economic Behavior & Organization**, 2026'
+  year: 2026
+  topics:
+  - conflict
+  selected: false
+  links:
+  - label: PDF
+    url: /uploads/2026-preventive-war-endo.pdf
+  - label: Appendix
+    url: /uploads/2026-preventive-war-endo-app.pdf
+  - label: Data & Code
+    url: /uploads/2026-preventive-war-endo-software-data.zip
+  - label: DOI
+    url: https://doi.org/10.1016/j.jebo.2026.107413
+  abstract: 'Preventive war arises from fears of future power shifts threatening the status quo. However,
+    critics argue that since power shifts can be influenced by states'' strategic decisions, preventive
+    war can always be avoided. Using a lab experiment and a representative survey, this paper investigates
+    how states'' endogenous decisions affect the likelihood of conflict. We focus on two strategies: a
+    containment policy, where rising states halt their own growth to prevent a power shift, and a commitment
+    policy, where they make binding future offers without altering the power shift trajectory. Our findings
+    show that while both policies reduce the likelihood of preventive war, containment is much less preferred
+    than commitment. Additionally, declining states often resort to costly coercive containment measures
+    rather than trusting the self-containment of rising states. In the representative survey, we pose
+    conceptually similar questions to understand broader public opinions regarding international politics
+    and find patterns that are consistent with the experimental results.'
+  bibtex: "@article{dong_2026,\n\ttitle = {Curtailed Ambition: Endogenous Power Shift and Preventive War},\n\
+    \  author = {Dong, Lu and Huang, Lingbo},\n  journal = {Journal of Economic Behavior & Organization},\n\
+    \  Year = {2026},\n\tvolume = {242},\n  pages = {107413},\n\tdoi = {10.1016/j.jebo.2026.107413},\n\
+    }"
+- id: tax-peer-endo
+  title: Who Stands Up to Persuade? Voluntary Influencers in Public Support for Pigouvian Taxation
+  coauthors: with Silvia Tiezzi and Erte Xiao
+  venue: '**Economic Inquiry**, 2026'
+  year: 2026
+  topics:
+  - policy-methods
+  - cooperation
+  selected: false
+  links:
+  - label: PDF
+    url: /uploads/2026-taxpeer-endo.pdf
+  - label: Appendix
+    url: /uploads/2026-taxpeer-endo-app.pdf
+  - label: Data & Code
+    url: /uploads/2026-taxpeer-endo-software-data.zip
+  - label: DOI
+    url: https://doi.org/10.1111/ecin.70019
+  abstract: We examine how voters choose to influence others’ attitudes toward policy, focusing on the
+    context of Pigouvian taxation. Data from a controlled laboratory experiment show that individuals
+    are generally reluctant to stand up and persuade others. Among those who do, both tax supporters and
+    objectors are equally likely to volunteer—and equally persuasive. As a result, overall negative attitudes
+    toward Pigouvian taxes persist. Moreover, it is the strength of individuals’ initial views, rather
+    than an informational advantage, that increases the likelihood of self-nomination as first voters,
+    regardless of the direction of those views. These findings help explain the enduring lack of public
+    support for welfare-enhancing tax policies and suggest avenues for addressing it.
+  bibtex: "@article{huang_2026,\n\ttitle = {Who Stands Up to Persuade? Voluntary Influencers in Public\
+    \ Support for Pigouvian Taxation},\n  author = {Huang, Lingbo and Tiezzi, Silvia and Xiao, Erte},\n\
+    \  journal = {Economic Inquiry},\n  Year = {2026},\n\tvolume = {64},\n  number = {1},\n  pages = {286-299},\n\
+    \tdoi = {10.1111/ecin.70019},\n}"
+- id: booking
+  title: Born to Wait? A Study on Allocation Rules in Booking Systems
+  coauthors: with Tracy Xiao Liu and Jun Zhang
+  venue: '**Production and Operations Management**, 2025'
+  year: 2025
+  topics:
+  - market-design
+  selected: true
+  links:
+  - label: PDF
+    url: /uploads/2025-booking.pdf
+  - label: Appendix
+    url: /uploads/2025-booking-app.pdf
+  - label: Data & Code
+    url: /uploads/2025-booking-software-data.zip
+  - label: DOI
+    url: https://doi.org/10.1177/10591478251318916
+  abstract: Queue-based rules for allocating scarce goods are widely utilized in booking systems due to
+    their perceived efficiency. However, empirical investigations into the externalities and opportunity
+    costs of queuing in multitasking scenarios are limited. This paper reports on two laboratory experiments
+    that compare a queue-based rule with a lottery-based rule by quantifying their respective efficiency
+    losses. Our findings indicate that while the queue-based rule demonstrates superior allocative efficiency,
+    it incurs significant losses in productive efficiency attributed to opportunity costs of time. In
+    contrast, the lottery-based rule exhibits improved overall efficiency with minimal time spent on the
+    booking system. Additionally, under the queue-based rule, participants display bimodal behavior, either
+    engaging fully or abstaining from the booking system, influenced by their time valuations. Further,
+    while providing queue length information facilitates more efficient coordination, it also leads to
+    more frequent task-switching behavior that negates any productive efficiency gain from improved coordination.
+    This research underscores the crucial need to reevaluate allocation mechanisms in booking systems,
+    taking into account their externalities.
+  bibtex: "@article{huang_2025,\n\ttitle = {Born to Wait? A Study on Allocation Rules in Booking Systems},\n\
+    \  author = {Huang, Lingbo and Liu, Tracy Xiao and Zhang, Jun},\n  journal = {Production and Operations\
+    \ Management},\n  Year = {2025},\n\tvolume = {34},\n  number = {8},\n  pages = {2348-2362},\n\tdoi\
+    \ = {10.1177/10591478251318916},\n}"
+- id: unequal-opportunity
+  title: '''They Never Had a Chance'': Unequal Opportunities and Fair Redistributions'
+  coauthors: with Lu Dong and Jaimie W. Lien
+  venue: '**Economic Journal**, 2025'
+  year: 2025
+  topics:
+  - fairness
+  selected: true
+  links:
+  - label: PDF
+    url: /uploads/2025-unequal-opportunity.pdf
+  - label: Appendix
+    url: /uploads/2025-unequal-opportunity-app.pdf
+  - label: Data
+    url: /uploads/2025-unequal-opportunity-data.zip
+  - label: DOI
+    url: https://doi.org/10.1093/ej/ueae099
+  abstract: A meritocratic fairness ideal typically asserts that income inequality is justifiable if it
+    arises from differences in performance rather than mere luck. In this study, we present experimental
+    evidence that reveals how merit judgments are influenced by the sources of performance differentials,
+    while holding fixed the underlying impact on incentives to perform. Drawing inspiration from real-world
+    factors that create inequality, we investigate unequal opportunities in education and employment that
+    impact performance. Contrary to some earlier findings suggesting that merit judgments are unaffected
+    by unequal circumstances, our study demonstrates that individuals’ redistributive behaviour is responsive
+    to both the nature and extent of these unequal opportunities. This research thus provides fresh insights
+    into the nuanced factors that motivate people to endorse income redistribution.
+  bibtex: "@article{dong_2025,\n\ttitle = {'They Never Had a Chance': Unequal Opportunities and Fair Redistributions},\n\
+    \  author = {Dong, Lu and Huang, Lingbo and Lien, Jaimie W.},\n  journal = {Economic Journal},\n \
+    \ Year = {2025},\n\tvolume = {135},\n  number = {667},\n  pages = {914-942},\n\tdoi = {10.1093/ej/ueae099},\n\
+    }"
+- id: conflict-network
+  title: How Alliances Form and Conflict Ensues
+  coauthors: with Lu Dong, Jaimie W. Lien, and Jie Zheng
+  venue: '**Games and Economic Behavior**, 2024'
+  year: 2024
+  topics:
+  - conflict
+  selected: true
+  links:
+  - label: PDF
+    url: /uploads/2024-conflict-network.pdf
+  - label: Appendix
+    url: /uploads/2024-conflict-network-app.pdf
+  - label: DOI
+    url: https://doi.org/10.1016/j.geb.2024.05.009
+  abstract: In a social network in which friendly and rival bilateral links can be formed, how do alliances
+    between decision-makers form, and what determines whether a conflict will arise? We study a network
+    formation game between ex-ante symmetric players in the laboratory to examine the dynamics of alliance
+    formation and conflict evolution. A peaceful equilibrium yields the greatest social welfare, while
+    a successful bullying attack transfers the victimized player’s resources evenly to the attackers at
+    a cost. In within-subject and between-subject laboratory experiments, we find that the relative frequency
+    of peaceful and bullying outcomes increases in the cost of attack. We further examine the dynamics
+    leading to the final network and find that groups tend to coordinate quickly on a first target for
+    attack, while the first attacker entails a non-negligible risk of successful counter-attack. These
+    findings provide insights for understanding social dynamics in group coordination.
+  bibtex: "@article{dong_2024,\n\ttitle = {How Alliances Form and Conflict Ensues},\n  author = {Dong,\
+    \ Lu and Huang, Lingbo and Lien, Jaimie W. and Zheng, Jie},\n  journal = {Games and Economic Behavior},\n\
+    \  Year = {2024},\n\tvolume = {146},\n  pages = {255-276},\n\tdoi = {10.1016/j.geb.2024.05.009},\n\
+    }"
+- id: preventive-war
+  title: Preventive Wars
+  coauthors: with Klaus Abbink and Lu Dong
+  venue: '**Games and Economic Behavior**, 2023'
+  year: 2023
+  topics:
+  - conflict
+  selected: true
+  links:
+  - label: PDF
+    url: /uploads/2023-preventive-war.pdf
+  - label: Appendix
+    url: /uploads/2023-preventive-war-app.pdf
+  - label: Data & Code
+    url: /uploads/2023-preventive-war-software-data.zip
+  - label: DOI
+    url: https://doi.org/10.1016/j.geb.2023.08.018
+  abstract: The rise of a new power may lead the dominant power to seek a preventive war. We study this
+    scenario in an experimental two-stage bargaining game. In each stage, the rising power makes a bargaining
+    offer and the declining power must choose whether to accept it or fight. Between the two stages, the
+    winning probability shifts towards the rising power. We find fewer preventive wars when the power
+    shift is smaller and when the rising state has the commitment power. Communication and repeated interaction
+    decrease the likelihood of preventive wars. High fighting costs almost eliminate such wars when the
+    rising power's first-stage offer is sufficiently large.
+  bibtex: "@article{abbink_2023,\n\ttitle = {Preventive Wars},\n  author = {Abbink, Klaus and Dong, Lu\
+    \ and Huang, Lingbo},\n  journal = {Games and Economic Behavior},\n  Year = {2023},\n\tvolume = {142},\n\
+    \  pages = {552-569},\n\tdoi = {10.1016/j.geb.2023.08.018},\n}"
+- id: judgmental-giving
+  title: Persuadable or Dissuadable Altruists? The Impact of Information of Recipient Characteristics
+    on Giving
+  coauthors: with Lata Gangadharan, Philip J. Grossman, C. Matthew Leister, and Erte Xiao
+  venue: '**Economic Journal**, 2023'
+  year: 2023
+  topics:
+  - fairness
+  selected: true
+  badges:
+  - Featured Article
+  links:
+  - label: PDF
+    url: /uploads/2023-judgmental-giving.pdf
+  - label: Appendix
+    url: /uploads/2023-judgmental-giving-app.pdf
+  - label: Data & Code
+    url: /uploads/2023-judgmental-giving-software-data.zip
+  - label: DOI
+    url: https://doi.org/10.1093/ej/uead062
+  abstract: 'We investigate how information about recipients'' characteristics affects donors'' giving
+    as opposed to when no information is available. In a rational model in which information causes a
+    donor to update her assessment of the recipient''s deservingness, we introduce the idea that altruism
+    can be ''persuadable'' (''dissuadable'') by information about positive (negative) characteristics.
+    We report data from three experiments in which donors are provided information regarding three recipient
+    characteristics: alcoholism, attending courses, and disability. Across different characteristics,
+    our results are broadly consistent with the predictions of persuadable altruism. Overall, we find
+    a positive net impact of providing information on aggregate giving.'
+  bibtex: "@article{gangadharan_2023,\n\ttitle = {Persuadable or Dissuadable Altruists? The Impact of\
+    \ Information of Recipient Characteristics on Giving},\n  author = {Gangadharan, Lata and Grossman,\
+    \ Philip J. and Huang, Lingbo and Leister, C. Matthew and Xiao, Erte},\n  journal = {Economic Journal},\n\
+    \  Year = {2023},\n\tvolume = {133},\n  number = {656},\n  pages = {2925-2948},\n\tdoi = {10.1093/ej/uead062},\n\
+    }"
+- id: talk-behind
+  title: 'Talking Behind Your Back: Communication and Team Cooperation'
+  coauthors: with Klaus Abbink and Lu Dong
+  venue: '**Management Science**, 2022'
+  year: 2022
+  topics:
+  - cooperation
+  selected: true
+  links:
+  - label: PDF
+    url: /uploads/2022-talkbehind.pdf
+  - label: Appendix
+    url: /uploads/2022-talkbehind-app.pdf
+  - label: Data & Code
+    url: /uploads/2022-talkbehind-software-data.zip
+  - label: DOI
+    url: https://doi.org/10.1287/mnsc.2021.4143
+  abstract: 'Communication is one of the most effective devices in promoting team cooperation. However,
+    asymmetric communication sometimes breeds collusion and hurts team efficiency. Here, we present experimental
+    evidence showing that excluding one member from team communication hurts team cooperation: the communicating
+    partners collude in profit allocation against the excluded member, and the latter reacts by exerting
+    less effort. Allowing the partners to reach out to the excluded member partially restores cooperation
+    and fairness in profit allocation; but it does not stop the partners from talking behind that member''s
+    back even when they could have talked publicly. The partners sometimes game the system by tricking
+    the excluded member into contributing but then grabbing all profits for themselves.'
+  bibtex: "@article{abbink_2022,\n\ttitle = {Talking Behind Your Back: Communication and Team Cooperation},\n\
+    \  author = {Abbink, Klaus and Dong, Lu and Huang, Lingbo},\n  journal = {Management Science},\n \
+    \ Year = {2022},\n\tvolume = {68},\n  number = {7},\n  pages = {5187--5200},\n\tdoi = {10.1287/mnsc.2021.4143},\n\
+    }"
+- id: tax-supply
+  title: Tax Liability Side Equivalence and Time Delayed Externalities
+  coauthors: with Silvia Tiezzi and Erte Xiao
+  venue: '**European Journal of Political Economy**, 2022'
+  year: 2022
+  topics:
+  - policy-methods
+  selected: false
+  links:
+  - label: PDF
+    url: /uploads/2022-taxsupply.pdf
+  - label: DOI
+    url: https://doi.org/10.1016/j.ejpoleco.2021.102110
+  abstract: Past experimental research suggests that attitudes towards corrective taxes may depend on
+    whether they are levied on the supply side or on the demand side of the market, violating the well-known
+    Tax Liability-Side Equivalence Principle. Other experimental research has shown that consumers are
+    more likely to oppose the introduction of corrective taxes if their benefits occur only in the future.
+    This paper tests whether manipulating the statutory incidence of the tax interferes with the negative
+    delay effect on public support for taxation. Data from our experiment show that the delay effect is
+    robust regardless of the statutory incidence of the tax.
+  bibtex: "@article{huang_2022,\n\ttitle = {Tax liability side equivalence and time delayed externalities},\n\
+    \  author = {Huang, Lingbo and Tiezzi, Silvia and Xiao, Erte},\n  journal = {European Journal of Political\
+    \ Economy},\n  Year = {2022},\n\tvolume = {72},\n  pages = {102110},\n\tdoi = {10.1016/j.ejpoleco.2021.102110},\n\
+    }"
+- id: rocket
+  title: 'Arms Races and Conflict: Experimental Evidence'
+  coauthors: with Klaus Abbink and Lu Dong
+  venue: '**Economic Journal**, 2021'
+  year: 2021
+  topics:
+  - conflict
+  selected: true
+  links:
+  - label: PDF
+    url: /uploads/2021-rocket.pdf
+  - label: Appendix
+    url: /uploads/2021-rocket-app.pdf
+  - label: Data & Code
+    url: /uploads/2021-rocket-software-data.zip
+  - label: DOI
+    url: https://doi.org/10.1093/ej/ueaa096
+  abstract: We study escalation and aggression in an experimental first-strike game in which two participants
+    play multiple rounds of a money-earning task. In each round, both players can spend money to accumulate
+    weapons. The player with more weapons can spend money to strike against the other player, which almost
+    totally eliminates the victim’s earnings potential and removes their capacity to strike. Weapons can
+    serve as a means of deterrence. In four treatments, we find that deterrence is strengthened if weapon
+    stocking cannot be observed, that a balance of power is effective in maintaining peace, and that mutually
+    beneficial trade decreases the risk of confrontation, but not necessarily the likelihood of costly
+    arms races.
+  bibtex: "@article{abbink_2021,\n\ttitle = {Arms Races and Conflict: Experimental Evidence},\n  author\
+    \ = {Abbink, Klaus and Dong, Lu and Huang, Lingbo},\n  journal = {Economic Journal},\n  Year = {2021},\n\
+    \tvolume = {131},\n  number = {637},\n  pages = {1883-1904},\n\tdoi = {10.1093/ej/ueaa096},\n}"
+- id: tax-peer
+  title: Peer Effects in Public Support for Pigouvian Taxation
+  coauthors: with Erte Xiao
+  venue: '**Journal of Economic Behavior & Organization**, 2021'
+  year: 2021
+  topics:
+  - policy-methods
+  - cooperation
+  selected: false
+  links:
+  - label: PDF
+    url: /uploads/2021-taxpeer.pdf
+  - label: Appendix
+    url: /uploads/2021-taxpeer-app.pdf
+  - label: DOI
+    url: https://doi.org/10.1016/j.jebo.2021.04.019
+  abstract: Despite the efficacy of Pigouvian taxes, governments often find them surprisingly controversial
+    to implement. Evidence suggests the reason may be their complexity, which stems from the delay of
+    externality. This paper studies whether communication among peers can promote public support for Pigouvian
+    taxation. Using a market experiment with time-delayed negative externalities, we find that support
+    for Pigouvian taxation increases when tax supporters can explain their position to other voters. We
+    show that the peer effects cannot be explained by simple imitation or compliance, but are more likely
+    to be driven by social learning. Our findings provide converging evidence for the role of complexity
+    in the lack of support for Pigouvian taxes. These results point to the importance of giving voice
+    and visibility to members of the general public who support efficient but complex tax policies.
+  bibtex: "@article{huang_2021,\n\ttitle = {Peer effects in public support for Pigouvian taxation},\n\
+    \  author = {Huang, Lingbo and Xiao, Erte},\n  journal = {Journal of Economic Behavior \\& Organization},\n\
+    \  Year = {2021},\n\tvolume = {187},\n  pages = {192--204},\n\tdoi = {10.1016/j.jebo.2021.04.019},\n\
+    }"
+- id: tug-of-war
+  title: 'Pulling for the Team: Competition Between Political Partisans'
+  coauthors: with Peter DeScioli and Zahra Murad
+  venue: '**Evolutionary Psychological Science**, 2021'
+  year: 2021
+  topics:
+  - conflict
+  selected: false
+  links:
+  - label: PDF
+    url: /uploads/2021-tug-of-war.pdf
+  - label: Appendix
+    url: /uploads/2021-tug-of-war-app.pdf
+  - label: DOI
+    url: https://doi.org/10.1007/s40806-020-00272-8
+  abstract: 'To compete for power and resources, people form groups including political parties, special
+    interest groups, and international coalitions. We use economic experiments to investigate how people
+    balance the desire for their group’s victory versus their own expenditure of effort. We design an
+    economic tug of war in which the side that exerts greater costly effort wins a prize. In Experiment
+    1, participants compete individually or in teams, which were assigned arbitrarily. In Experiment 2,
+    participants compete individually or in teams based on political partisanship, Democrats against Republicans.
+    In both experiments, participants shirked by exerting 20% less effort in teams than in individual
+    competition. Moreover, we did not find an effect of partisan framing: Participants exerted no more
+    effort on political teams than arbitrary teams, contrary to theories asserting the automatic potency
+    of partisanship. We discuss why it is difficult for groups, including political partisans, to mobilize
+    in competition.'
+  bibtex: "@article{huang_2021,\n\ttitle = {Pulling for the Team: Competition Between Political Partisans},\n\
+    \  author = {Huang, Lingbo and DeScioli, Peter and Murad, Zahra},\n  journal = {Evolutionary Psychological\
+    \ Science},\n  Year = {2021},\n\tvolume = {7},\n  number = {2},\n  pages = {97--105},\n\tdoi = {10.1007/s40806-020-00272-8},\n\
+    }"
+- id: bestofthree-lab
+  title: 'Fighting Alone versus Fighting for a Team: An Experiment on Multiple Pairwise Contests'
+  coauthors: with Zahra Murad
+  venue: '**Journal of Economic Behavior & Organization**, 2021'
+  year: 2021
+  topics:
+  - conflict
+  selected: false
+  links:
+  - label: PDF
+    url: /uploads/2021-bestofthree-lab.pdf
+  - label: Appendix
+    url: /uploads/2021-bestofthree-lab-app.pdf
+  - label: DOI
+    url: https://doi.org/10.1016/j.jebo.2021.01.020
+  abstract: 'People who compete alone may entertain different psychological motivations from those who
+    compete for a team. We examine how psychological motivations influence individual competitive behavior
+    in response to a head start or a handicap when competing alone or competing for a team. We find that
+    contestants'' behavior in both individual and team contests exhibits a psychological momentum effect,
+    whereby leaders fight harder than trailers. However, the momentum effect is significantly larger in
+    individual contests than in team contests and further disappears in team contests that are enriched
+    with pre-play communication. The standard economic model, which predicts neither momentum effects
+    nor treatment differences, fails to explain our findings. The findings can be better explained by
+    a combination of two behavioral models: disappointment aversion and team spirit.'
+  bibtex: "@article{huang_2021,\n\ttitle = {Fighting alone versus fighting for a team: An experiment on\
+    \ multiple pairwise contests},\n  author = {Huang, Lingbo and Murad, Zahra},\n  journal = {Journal\
+    \ of Economic Behavior \\& Organization},\n  Year = {2021},\n\tvolume = {183},\n  pages = {616--631},\n\
+    \tdoi = {10.1016/j.jebo.2021.01.020},\n}"
+- id: feedback
+  title: Feedback Spillover Effect on Competitiveness Across Unrelated Tasks
+  coauthors: with Zahra Murad
+  venue: '**Behavioral Research in Accounting**, 2020'
+  year: 2020
+  topics:
+  - conflict
+  selected: false
+  links:
+  - label: PDF
+    url: /uploads/2020-feedback.pdf
+  - label: Appendix
+    url: /uploads/2020-feedback-app.pdf
+  - label: DOI
+    url: https://doi.org/10.2308/bria-52583
+  abstract: Employees typically work on multiple tasks that require unrelated skills and abilities. While
+    past research strongly supports that relative performance feedback influences employee performance
+    and effort allocation, little is known about the effect of relative performance feedback on employee
+    competitiveness. Using a lab experiment, we study and confirm a complementary feedback spillover effect——relative
+    performance feedback in the first task positively affects competitiveness in the unrelated second
+    task. Furthermore, we find that the effect operates jointly and independently through belief- and
+    taste-altering mechanisms. The results have important implications for organizations to understand
+    both the power and the limitations of using relative performance feedback as an intervention policy
+    in the design of accounting, control, and reporting systems.
+  bibtex: "@article{huang_2020,\n\ttitle = {Feedback Spillover Effect on Competitiveness Across Unrelated\
+    \ Tasks},\n  author = {Huang, Lingbo and Murad, Zahra},\n  journal = {Behavioral Research in Accounting},\n\
+    \  Year = {2020},\n\tvolume = {32},\n  number = {1},\n  pages = {69--85},\n\tdoi = {10.2308/bria-52583},\n\
+    }"
+- id: bestofthree-field
+  title: Is There No 'I' in Team? Strategic Effects in Multi-Battle Team Competition
+  coauthors: with Lu Dong
+  venue: '**Journal of Economic Psychology**, 2019'
+  year: 2019
+  topics:
+  - conflict
+  selected: false
+  links:
+  - label: PDF
+    url: /uploads/2019-bestofthree-field.pdf
+  - label: DOI
+    url: https://doi.org/10.1016/j.joep.2018.04.007
+  abstract: Individuals may respond differently to their own past performance than to their teammates'
+    performance in a multi-battle competition. Using field data from professional squash team tournaments,
+    we show that while previous individual success begets more success, teammates' past performance has
+    little impact on players' immediate and overall battle performance. It could be argued that players
+    follow the heuristic of doing their best for their teams while at the same time succumbing to a psychological
+    momentum effect, which suggests that responses to their own previous performance depend on the full
+    history of previous battle outcomes. Our analysis, however, cannot reject that players are motivated
+    by a strategic momentum effect, which predicts that responses only depend on the current state of
+    battle outcomes irrespective of its precise realization in history.
+  bibtex: "@article{dong_2019,\n\ttitle = {Is there no 'I' in team? Strategic effects in multi-battle\
+    \ team competition},\n  author = {Dong, Lu and Huang, Lingbo},\n  journal = {Journal of Economic Psychology},\n\
+    \  Year = {2019},\n\tvolume = {75},\n  pages = {102070},\n\tdoi = {10.1016/j.joep.2018.04.007},\n}"
+- id: GM-identity
+  title: Favoritism and Fairness in Teams
+  coauthors: with Lu Dong
+  venue: '**Games**, 2018'
+  year: 2018
+  topics:
+  - cooperation
+  - fairness
+  selected: false
+  links:
+  - label: PDF
+    url: /uploads/2018-GM-identity.pdf
+  - label: DOI
+    url: https://doi.org/10.3390/g9030065
+  abstract: We experimentally study how people resolve a tension between favoritism and fairness when
+    allocating a profit in a team production setting. Past research shows that people tend to favor their
+    ingroup at the cost of an outgroup when allocating a given amount of money. However, when the money
+    to be allocated depends on joint production, we find that most players allocate proportionally according
+    to others' relative contributions, irrespective of their social identity affiliations. We discuss
+    the implications of our findings on how distributive norms could shape team cooperation.
+  bibtex: "@article{dong_2018,\n\ttitle = {Favoritism and Fairness in Teams},\n  author = {Dong, Lu and\
+    \ Huang, Lingbo},\n  journal = {Games},\n  Year = {2018},\n\tvolume = {9},\n  number = {3},\n  pages\
+    \ = {65},\n\tdoi = {10.3390/g9030065},\n}"
+- id: disappointment-aversion
+  title: Disappointment Aversion and Social Comparisons in a Real-Effort Competition
+  coauthors: with Simon Gächter and Martin Sefton
+  venue: '**Economic Inquiry**, 2018'
+  year: 2018
+  topics:
+  - conflict
+  selected: false
+  links:
+  - label: PDF
+    url: /uploads/2018-slider.pdf
+  - label: Appendix
+    url: /uploads/2018-slider-app.pdf
+  - label: DOI
+    url: https://doi.org/10.1111/ecin.12498
+  abstract: We present an experiment to investigate the source of disappointment aversion in a sequential
+    real-effort competition. Specifically, we study the contribution of social comparison effects to the
+    disappointment aversion previously identified in a two-person real-effort competition (Gill and Prowse,
+    2012). To do this we compare 'social' and 'asocial' versions of the Gill and Prowse experiment, where
+    the latter treatment removes the scope for social comparisons. If disappointment aversion simply reflects
+    an asymmetric evaluation of losses and gains we would expect it to survive in our asocial treatment.
+    Alternatively, if losing to or winning against another person affects the evaluation of losses/gains,
+    as we show would be theoretically the case under asymmetric inequality aversion, we would expect treatment
+    differences. We find behavior in social and asocial treatments to be similar, suggesting that social
+    comparisons have little impact in this setting. Unlike in Gill and Prowse we do not find evidence
+    of disappointment aversion.
+  bibtex: "@article{gachter_2018,\n\ttitle = {Disappointment Aversion and Social Comparisons in a Real-Effort\
+    \ Competition},\n  author = {Gächter, Simon and Huang, Lingbo and Sefton, Martin},\n  journal = {Economic\
+    \ Inquiry},\n  Year = {2018},\n\tvolume = {56},\n  number = {3},\n  pages = {1512--1525},\n\tdoi =\
+    \ {10.1111/ecin.12498},\n}"
+- id: ball-catch
+  title: 'Combining ''Real Effort'' with Induced Effort Costs: The Ball-Catching Task'
+  coauthors: with Simon Gächter and Martin Sefton
+  venue: '**Experimental Economics**, 2016'
+  year: 2016
+  topics:
+  - policy-methods
+  selected: true
+  badges:
+  - Lead Article
+  links:
+  - label: PDF
+    url: /uploads/2016-ball-catch.pdf
+  - label: Software
+    url: /uploads/2016-ball-catch-software.zip
+  - label: Data
+    url: /uploads/2016-ball-catch-data.zip
+  - label: Poster
+    url: /uploads/2016-ball-catch-poster.pdf
+  - label: Video
+    url: /uploads/2016-ball-catch-demo.mp4
+  - label: DOI
+    url: https://doi.org/10.1007/s10683-015-9465-9
+  abstract: We introduce the 'ball-catching task', a novel computerized task, which combines a tangible
+    action ('catching balls') with induced material cost of effort. The central feature of the ball-catching
+    task is that it allows researchers to manipulate the cost of effort function as well as the production
+    function, which permits quantitative predictions on effort provision. In an experiment with piece-rate
+    incentives we find that the comparative static and the point predictions on effort provision are remarkably
+    accurate. We also present experimental findings from three classic experiments, namely, team production,
+    gift exchange and tournament, using the task. All of the results are closely in line with the stylized
+    facts from experiments using purely induced values. We conclude that the ball-catching task combines
+    the advantages of real effort tasks with the use of induced values, which is useful for theory-testing
+    purposes as well as for applications.
+  bibtex: "@article{gachter_2016,\n\ttitle = {Combining \"Real Effort\" with Induced Effort Costs: The\
+    \ Ball-Catching Task},\n  author = {Gächter, Simon and Huang, Lingbo and Sefton, Martin},\n  journal\
+    \ = {Experimental Economics},\n  Year = {2016},\n\tvolume = {19},\n  number = {4},\n  pages = {687-712},\n\
+    \tdoi = {10.1007/s10683-015-9465-9},\n}"
+- id: double-elimination
+  title: Prize and Incentives in Double-Elimination Tournaments
+  coauthors: Solo-authored
+  venue: '**Economics Letters**, 2016'
+  year: 2016
+  topics:
+  - conflict
+  selected: false
+  links:
+  - label: PDF
+    url: /uploads/2016-double-elimination.pdf
+  - label: DOI
+    url: https://doi.org/10.1016/j.econlet.2016.08.035
+  abstract: I examine a game-theoretical model of two variants of double- elimination tournaments, and
+    derive the equilibrium behavior of symmetric players and the optimal prize allocation assuming a designer
+    aims to maximize total effort. I compare these theoretical properties to the well-known single-elimination
+    tournament.
+  bibtex: "@article{huang_2016,\n\ttitle = {Prize and Incentives in Double-Elimination Tournaments},\n\
+    \  author = {Huang, Lingbo},\n  journal = {Economics Letters},\n  Year = {2016},\n\tvolume = {147},\n\
+    \  pages = {116-120},\n\tdoi = {10.1016/j.econlet.2016.08.035},\n}"
+- id: reproducibility-ms
+  group: other
+  title: Reproducibility in Management Science
+  coauthors: Management Science Reproducibility Collaboration
+  venue: '**Management Science**, 2024'
+  year: 2024
+  badges:
+  - Collaboration
+  topics:
+  - policy-methods
+  selected: false
+  links:
+  - label: DOI
+    url: https://doi.org/10.1287/mnsc.2023.03556
+  bibtex: |-
+    @article{ms_reproducibility_2024,
+      title = {Reproducibility in Management Science},
+      author = {Fi{\v{s}}ar, Milo{\v{s}} and Greiner, Ben and Huber, Christoph and Katok, Elena and Ozkes, Ali I. and {Management Science Reproducibility Collaboration}},
+      journal = {Management Science},
+      year = {2024},
+      volume = {70},
+      number = {3},
+      pages = {1343--1356},
+      doi = {10.1287/mnsc.2023.03556},
+    }

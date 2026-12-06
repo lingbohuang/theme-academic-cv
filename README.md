@@ -1,52 +1,29 @@
-# [Hugo Academic CV Theme](https://github.com/HugoBlox/theme-academic-cv)
+# Lingbo Huang — Personal Academic Website
 
-[![Screenshot](.github/preview.webp)](https://hugoblox.com/templates/)
+Personal academic website for **Lingbo Huang** (Professor of Economics, Center for Economic Research, Shandong University), deployed on Netlify at [lingbohuang.com](https://lingbohuang.com).
 
-The Hugo **Academic CV Template** empowers you to easily create your job-winning online resumé, showcase your academic publications, and create online courses or knowledge bases to grow your audience.
+## Architecture
 
-[![Get Started](https://img.shields.io/badge/-Get%20started-ff4655?style=for-the-badge)](https://hugoblox.com/templates/)
-[![Discord](https://img.shields.io/discord/722225264733716590?style=for-the-badge)](https://discord.com/channels/722225264733716590/742892432458252370/742895548159492138)  
-[![Twitter Follow](https://img.shields.io/twitter/follow/GetResearchDev?label=Follow%20on%20Twitter)](https://twitter.com/GetResearchDev)
+- **Single data source**: [`data/site.yaml`](data/site.yaml) holds profile details, navigation links, working papers, peer-reviewed publications, BibTeX records, and CV entries.
+- **Static generator**: [`scripts/build.mjs`](scripts/build.mjs) renders [`src/template.html`](src/template.html) into `public/index.html`, generates `.bib` endpoints under `public/bib/` and `public/publication/<slug>/cite.bib`, writes Netlify `_redirects`, `sitemap.xml`, and `robots.txt`, and copies `static/` (including all files in `static/uploads/`).
+- **Styling & interactivity**: [`static/css/styles.css`](static/css/styles.css) and [`static/js/app.js`](static/js/app.js) provide the Swiss Editorial Index layout, automatic light/dark mode (`prefers-color-scheme` with manual `Auto / Light / Dark` cycle), topic filtering, `Status` vs. `Topic` grouping, live search, and inline abstract/BibTeX drawers.
 
-️**Trusted by 250,000+ researchers, educators, and students.** Highly customizable via the integrated **no-code, Hugo Blox Builder**, making every site truly personalized ⭐⭐⭐⭐⭐
+## Local Development
 
-Easily write technical content with plain text Markdown, LaTeX math, diagrams, RMarkdown, or Jupyter, and import publications from BibTeX.
+```bash
+npm install
+npm run build
+npm run preview
+```
 
-[Check out the latest demo](https://academic-demo.netlify.app/) of what you'll get in less than 10 minutes, or [get inspired by our academics and research groups](https://hugoblox.com/creators/).
+Then open [http://localhost:8080](http://localhost:8080).
 
-The integrated [**Hugo Blox Builder**](https://hugoblox.com) and CMS makes it easy to create a beautiful website for free. Edit your site in the CMS (or your favorite editor), generate it with [Hugo](https://github.com/gohugoio/hugo), and deploy with GitHub or Netlify. Customize anything on your site with widgets, light/dark themes, and language packs.
+## Updating Content
 
-- 👉 [**Get Started**](https://hugoblox.com/templates/)
-- 📚 [View the **documentation**](https://docs.hugoblox.com/)
-- 💬 [Chat with the **Hugo Blox Builder community**](https://discord.gg/z8wNYzb) or [**Hugo community**](https://discourse.gohugo.io)
-- 🐦 Twitter: [@GetResearchDev](https://twitter.com/GetResearchDev) [@GeorgeCushen](https://twitter.com/GeorgeCushen) [#MadeWithHugoBlox](https://twitter.com/search?q=%23MadeWithHugoBlox&src=typed_query)
-- ⬇️ **Automatically import your publications from BibTeX** with the [Hugo Academic CLI](https://github.com/GetRD/academic-file-converter)
-- 💡 [Suggest an improvement](https://github.com/HugoBlox/hugo-blox-builder/issues)
-- ⬆️ **Updating?** View the [Update Guide](https://docs.hugoblox.com/reference/update/) and [Release Notes](https://github.com/HugoBlox/hugo-blox-builder/releases)
+1. **Add a paper PDF, appendix, or dataset**: Place the file in `static/uploads/`.
+2. **Add or edit a working paper or publication**: Edit [`data/site.yaml`](data/site.yaml) under `workingPapers` or `publications`. Local `/uploads/...` paths are verified at build time; missing files fail `npm run build`.
+3. **Update CV**: Replace `static/uploads/cv.pdf` and, if needed, update `cvSections` or `ledgerRows` in [`data/site.yaml`](data/site.yaml).
 
-## We ask you, humbly, to support this open source movement
+## Deployment
 
-Today we ask you to defend the open source independence of the Hugo Blox Builder and themes 🐧
-
-We're an open source movement that depends on your support to stay online and thriving, but 99.9% of our creators don't give; they simply look the other way.
-
-### [❤️ Click here to become a Sponsor, unlocking awesome perks such as _exclusive academic templates and blocks_](https://hugoblox.com/sponsor/)
-
-<!--
-<p align="center"><a href="https://hugoblox.com/templates/" target="_blank" rel="noopener"><img src="https://hugoblox.com/uploads/readmes/academic_logo_200px.png" alt="Hugo Academic Theme for Hugo Blox Builder"></a></p>
--->
-
-## Demo image credits
-
-- [Unsplash](https://unsplash.com)
-
-## Latest news
-
-<!--START_SECTION:news-->
-
-- [Easily make an academic CV website to get more cites and grow your audience 🚀](https://hugoblox.com/blog/easily-make-academic-website/)
-- [What&#39;s new in v5.2?](https://hugoblox.com/blog/whats-new-in-v5.2/)
-- [What&#39;s new in v5.1?](https://hugoblox.com/blog/whats-new-in-v5.1/)
-- [Version 5.0 (February 2021)](https://hugoblox.com/blog/version-5.0-february-2021/)
-- [Version 5.0 Beta 3 (February 2021)](https://hugoblox.com/blog/version-5.0-beta-3-february-2021/)
-<!--END_SECTION:news-->
+Netlify automatically runs `npm run build` and publishes `public/` (configured in [`netlify.toml`](netlify.toml)). Pushing to a non-`main` branch creates a Netlify Deploy Preview URL; merging to `main` updates [lingbohuang.com](https://lingbohuang.com).

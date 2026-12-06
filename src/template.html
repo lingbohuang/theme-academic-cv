@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-theme-mode="auto">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{TITLE}}</title>
+  <meta name="description" content="{{DESCRIPTION}}" />
+  <link rel="canonical" href="{{CANONICAL_URL}}" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="{{SITE_TITLE}}" />
+  <meta property="og:url" content="{{CANONICAL_URL}}" />
+  <meta property="og:title" content="{{TITLE}}" />
+  <meta property="og:description" content="{{DESCRIPTION}}" />
+  <meta property="og:image" content="{{OG_IMAGE}}" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="{{TITLE}}" />
+  <meta name="twitter:description" content="{{DESCRIPTION}}" />
+  <meta name="twitter:image" content="{{OG_IMAGE}}" />
+
+  <script>
+    (function () {
+      var mode = "auto";
+      try { mode = localStorage.getItem("lh-theme") || "auto"; } catch (e) {}
+      if (mode !== "light" && mode !== "dark" && mode !== "auto") mode = "auto";
+      var dark = mode === "dark" || (mode === "auto" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      var root = document.documentElement;
+      root.setAttribute("data-theme", dark ? "dark" : "light");
+      root.setAttribute("data-theme-mode", mode);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="/css/styles.css?v={{BUILD_HASH}}" />
+  {{JSON_LD}}
+  {{GA_SCRIPT}}
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-intro" id="site-intro">
+      {{HEADER_HTML}}
+    </header>
+
+    <div class="controls-bar" id="controls-bar">
+      {{CONTROLS_HTML}}
+    </div>
+
+    <main id="main-content">
+      <div id="sections-container">
+        {{SECTIONS_HTML}}
+      </div>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <p>No papers match the current filter or search query.</p>
+        <button type="button" class="reset-filters-btn" id="reset-filters-btn">[Reset Filters]</button>
+      </div>
+    </main>
+
+    <footer class="minimal-footer">
+      {{FOOTER_HTML}}
+    </footer>
+  </div>
+
+  <script id="site-data" type="application/json">{{SITE_DATA_JSON}}</script>
+  <script src="/js/app.js?v={{BUILD_HASH}}"></script>
+</body>
+</html>

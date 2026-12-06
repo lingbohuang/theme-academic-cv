@@ -32,3 +32,7 @@ Temporary Items
 # Temporary files
 *.tmp
 *.temp
+
+# Build and dependencies
+node_modules/
+public/
